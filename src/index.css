@@ -1,0 +1,237 @@
+:root {
+  --color-bg: #EAF3F8;        /* Sky Wash — primary background */
+  --color-card: #F6F9FA;      /* Cloud White — card/alt surface */
+  --color-ink: #163244;       /* Deep Current — primary text, dark surfaces */
+  --color-coral: #E8674F;     /* Coral Pop — SagoNut-EF accent */
+  --color-menthol: #3E7EA6;   /* Menthol Blue — NeuroNova accent */
+  --color-violet: #8B85C4;    /* Violet Mist — calm accent, used sparingly */
+
+  --font-display: 'Instrument Serif', Georgia, serif;   /* headlines, italic only */
+  --font-body: 'Plus Jakarta Sans', sans-serif;          /* all body copy, UI text */
+  --font-mono: 'IBM Plex Mono', monospace;               /* eyebrows, labels, data */
+
+  --bs-primary: #3E7EA6;
+  --bs-body-bg: #EAF3F8;
+  --bs-body-color: #163244;
+  --bs-body-font-family: var(--font-body);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.label-mono {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Section vertical padding rules */
+.section-padding {
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+}
+
+@media (max-width: 991.98px) {
+  .section-padding {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
+
+/* Container max-width & side padding rules */
+.custom-container {
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+@media (max-width: 991.98px) {
+  .custom-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+}
+
+/* Hide scrollbar utility */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Keyframes for Hero Dissolving Granules & Realistic Effervescent Bubbles */
+@keyframes dissolveRise {
+  0% {
+    transform: translateY(40px) scale(0.9);
+    opacity: 0.15;
+  }
+  50% {
+    transform: translateY(0px) scale(1.1);
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateY(-40px) scale(0.9);
+    opacity: 0.15;
+  }
+}
+
+@keyframes bubbleRiseWobble {
+  0% {
+    transform: translateY(60px) translateX(0px) scale(0.9);
+    opacity: 0.2;
+  }
+  20% {
+    transform: translateY(30px) translateX(-6px) scale(1);
+    opacity: 0.75;
+  }
+  40% {
+    transform: translateY(0px) translateX(6px) scale(1.05);
+    opacity: 0.9;
+  }
+  60% {
+    transform: translateY(-30px) translateX(-6px) scale(1);
+    opacity: 0.8;
+  }
+  80% {
+    transform: translateY(-60px) translateX(6px) scale(0.95);
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-90px) translateX(0px) scale(0.9);
+    opacity: 0.15;
+  }
+}
+
+@keyframes bubbleRiseWobblePop {
+  0% {
+    transform: translateY(60px) translateX(0px) scale(0.8);
+    opacity: 0.2;
+  }
+  20% {
+    transform: translateY(35px) translateX(6px) scale(1);
+    opacity: 0.75;
+  }
+  40% {
+    transform: translateY(10px) translateX(-6px) scale(1.05);
+    opacity: 0.85;
+  }
+  60% {
+    transform: translateY(-15px) translateX(6px) scale(1);
+    opacity: 0.8;
+  }
+  80% {
+    transform: translateY(-40px) translateX(-4px) scale(1.1);
+    opacity: 0.9;
+  }
+  92% {
+    transform: translateY(-50px) translateX(0px) scale(1.25);
+    opacity: 0.95;
+  }
+  96% {
+    transform: translateY(-52px) translateX(0px) scale(1.6);
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(-54px) translateX(0px) scale(2.1);
+    opacity: 0;
+  }
+}
+
+/* Keyframe for Hero Scroll Cue */
+@keyframes scrollcue {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translateY(22px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+}
+
+/* 3D Flip Card System */
+.flip-card {
+  perspective: 1000px;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner,
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Prefers-reduced-motion override */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .dissolve-granule {
+    animation: none !important;
+    transform: none !important;
+  }
+  .flip-card-inner {
+    transition: none !important;
+  }
+}
