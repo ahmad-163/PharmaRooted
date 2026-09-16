@@ -61,7 +61,7 @@ export function ContactCTA() {
           <div className="mb-4">
             <a
               ref={magneticButtonRef}
-              href="https://wa.me/92XXXXXXXXXX"
+              href="https://wa.me/923176595310"
               target="_blank"
               rel="noopener noreferrer"
               style={{

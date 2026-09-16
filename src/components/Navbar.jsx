@@ -117,7 +117,7 @@ function Navbar() {
           {/* Right: Order on WhatsApp Button (Scrolls away) */}
           <div className="d-none d-lg-block">
             <a
-              href="https://wa.me/92XXXXXXXXXX"
+              href="https://wa.me/923176595310"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -290,7 +290,7 @@ function Navbar() {
             </a>
           ))}
           <a
-            href="https://wa.me/92XXXXXXXXXX"
+            href="https://wa.me/923176595310"
             target="_blank"
             rel="noopener noreferrer"
             style={{

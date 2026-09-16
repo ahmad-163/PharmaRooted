@@ -169,7 +169,7 @@ export function Footer() {
           </a>
 
           <a
-            href="https://wa.me/92XXXXXXXXXX"
+            href="https://wa.me/923176595310"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="WhatsApp"

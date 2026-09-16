@@ -196,7 +196,7 @@ export function RitualSplit() {
             {/* WhatsApp CTA */}
             <a
               ref={sagonutMagneticRef}
-              href="https://wa.me/92XXXXXXXXXX"
+              href="https://wa.me/923176595310"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -337,7 +337,7 @@ export function RitualSplit() {
             {/* WhatsApp CTA */}
             <a
               ref={neuronovaMagneticRef}
-              href="https://wa.me/92XXXXXXXXXX"
+              href="https://wa.me/923176595310"
               target="_blank"
               rel="noopener noreferrer"
               style={{
